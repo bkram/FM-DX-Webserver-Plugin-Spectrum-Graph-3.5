@@ -1,5 +1,12 @@
 # Spectrum Graph plugin for FM-DX Webserver
 
+> [!NOTE]
+> This is a fork of [AmateurAudioDude's Spectrum Graph](https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Spectrum-Graph), based on v1.5.1.
+>
+> **Fork differences**
+> - No update checks against the upstream project (`CHECK_FOR_UPDATES = false`).
+> - The former "3.5 mode" (80–88 MHz) is now an upstream custom range. Set `"customRanges": "1, 3.5, 80, 88"` in `plugins_configs/SpectrumGraph.json`, or add it in the admin settings, to get a **3.5** button next to **FM**.
+
 This plugin scans the FM radio band in under 1.5 seconds, then displayed in a spectrum window.  
 Installed on hundreds of FM-DX Webservers worldwide.
 

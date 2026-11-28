@@ -12,7 +12,7 @@ const pluginVersion = '1.5.1';
 const AUTO_RESTART_ON_CONNECTION_ERROR = true;
 const FORCE_FALLBACK = false;
 const XDR_SENDS_HZ_FORM = true; // XDR tuners also receive 'Sw' from XDR-GTK, set false to send only 'Sf'
-const CHECK_FOR_UPDATES = true;
+const CHECK_FOR_UPDATES = false; // fork: no remote update check
 
 const pluginName = "Spectrum Graph";
 const pluginHomepageUrl = "https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Spectrum-Graph";

@@ -51,7 +51,7 @@ const pluginName = "Spectrum Graph";
 const pluginHomepageUrl = "https://github.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Spectrum-Graph";
 const pluginUpdateUrl = "https://raw.githubusercontent.com/AmateurAudioDude/FM-DX-Webserver-Plugin-Spectrum-Graph/refs/heads/main/SpectrumGraph/pluginSpectrumGraph.js";
 const pluginSetupOnlyNotify = false;
-const CHECK_FOR_UPDATES = true;
+const CHECK_FOR_UPDATES = false; // fork: no remote update check
 
 // Starts before anything else so every consumer can await it.
 let isPluginConfigReady = false;
